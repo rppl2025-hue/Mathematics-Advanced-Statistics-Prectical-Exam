@@ -1,0 +1,70 @@
+  1. Mean, Median, Mode (Customer Income)
+: Mean: Average income of all customers
+👉 Total income ÷ number of customers
+: Median: Middle income when all incomes are sorted
+: Mode: Most frequently occurring income
+
+  2. Standard Deviation vs Variance (Loan Amount)
+: Variance: Measures spread of loan amounts from mean (in squared units)
+: Standard Deviation: Square root of variance (easy to interpret)
+
+👉 Difference:
+
+: Variance → squared units
+: Standard deviation → original units (better for understanding)
+
+  3. Random Variable
+
+: A random variable is a variable whose value depends on chance.
+
+👉 Example:
+
+: Loan amount given to a customer
+: Credit score of a randomly selected customer
+
+ 4. Conditional Probability (Loan Default)
+
+: It is the probability of an event given that another event has occurred.
+
+👉 Example:
+
+: Probability that a customer defaults given credit score < 600
+
+  5. Bayes Theorem
+
+: Bayes Theorem helps update probability based on new information.
+
+👉 Formula idea:
+P(A|B) = [P(B|A) × P(A)] / P(B)
+
+👉 Bank use:
+
+: Predict loan default based on customer data (income, credit score, etc.)
+
+ 6. Empirical vs Theoretical Probability
+
+: Empirical Probability: Based on real data
+👉 Example: % of customers who actually default
+
+: Theoretical Probability: Based on assumptions/formula
+👉 Example: Probability calculated using mathematical model
+
+ 7. Poisson Distribution
+
+Used to model number of events happening in a fixed time.
+
+👉 Example (Business):
+
+: Number of loan defaults per month
+: Number of customers arriving at a bank per hour
+
+  8. Eigenvalues & Eigenvectors (Short Note)
+
+: Eigenvectors: Directions in data
+: Eigenvalues: Importance (magnitude) of those directions
+
+👉 In data analysis:
+
+: Used in PCA (Principal Component Analysis)
+: Helps reduce data dimensions
+: Finds most important patterns in data
